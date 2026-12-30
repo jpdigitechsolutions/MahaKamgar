@@ -66,7 +66,7 @@ class AuthController extends Controller
         ]);
 
         if (!$isProduction) {
-            Log::info("MahaKamgar Dev OTP generated for {$mobile} ({$purpose})");
+            Log::info("KamgarHub Dev OTP generated for {$mobile} ({$purpose})");
         }
 
         $responseData = [
@@ -166,7 +166,7 @@ class AuthController extends Controller
             ], 403);
         }
 
-        $token = $user->createToken('MahaKamgarAuth')->plainTextToken;
+        $token = $user->createToken('KamgarHubAuth')->plainTextToken;
 
         return response()->json([
             'success' => true,
@@ -267,7 +267,7 @@ class AuthController extends Controller
                 'name' => $request->name,
                 'mobile' => $request->mobile,
                 'email' => $request->email,
-                'password' => Hash::make($request->password ?? 'MahaKamgar@' . substr($request->mobile, -4)),
+                'password' => Hash::make($request->password ?? 'KamgarHub@' . substr($request->mobile, -4)),
                 'role' => $request->role,
                 'customer_type' => $request->role === 'customer'
                     ? ($request->customer_type ?? 'individual')
@@ -337,7 +337,7 @@ class AuthController extends Controller
             return $user;
         });
 
-        $token = $user->createToken('MahaKamgarAuth')->plainTextToken;
+        $token = $user->createToken('KamgarHubAuth')->plainTextToken;
 
         return response()->json([
             'success' => true,

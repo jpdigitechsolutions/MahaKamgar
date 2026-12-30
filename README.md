@@ -1,5 +1,5 @@
-# MahaKamgar (महाकामगार)
-### Maharashtra Labour & Skilled Worker Hiring Platform
+# KamgarHub (कामगारहब)
+### Maharashtra Labour & Skilled Worker Hiring Platform (by JP DigiTech Solutions)
 
 [![Platform](https://img.shields.io/badge/Platform-Maharashtra_Labour_Marketplace-blue.svg)](#)
 [![Backend](https://img.shields.io/badge/Backend-Laravel_11_LTS_PHP_8.2+-red.svg)](#)
@@ -11,7 +11,7 @@
 
 ## 📌 1. Project Vision
 
-**MahaKamgar** is an open, production-ready, local employment marketplace connecting unorganized labourers, skilled artisans, and technical workforce across all **36 districts of Maharashtra** with customers, builders, agricultural owners, and businesses.
+**KamgarHub** is a private, production-ready, local employment marketplace operated by **JP DigiTech Solutions**, connecting unorganized labourers, skilled artisans, and technical workforce across all **36 districts of Maharashtra** with customers, builders, agricultural owners, and businesses.
 
 ### Guiding Principles:
 * **100% Free at Launch**: No registration charges, no subscription locks, no lead-unlock fee, and no commission.
@@ -25,7 +25,7 @@
 
 ```
                       ┌───────────────────────────────────────────────┐
-                      │              MahaKamgar Clients               │
+                      │              KamgarHub Clients                │
                       │  - React 19 + TypeScript + Tailwind (Web/PWA) │
                       │  - Android React Native (Uses identical APIs) │
                       └───────────────────────┬───────────────────────┘
@@ -125,5 +125,5 @@ npm run dev
 * 🛣️ [Development Roadmap](docs/DEVELOPMENT_ROADMAP.md)
 
 ---
-Developed for **MahaKamgar** — Empowering Maharashtra's Local Workforce.
+Developed for **KamgarHub (JP DigiTech Solutions)** — Connecting Maharashtra's Local Workforce.
 

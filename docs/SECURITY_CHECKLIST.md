@@ -1,4 +1,4 @@
-# MahaKamgar - Security & Compliance Checklist
+# KamgarHub - Security & Compliance Checklist
 
 ## 1. Authentication & OTP Verification
 - [x] **Rate Limiting on OTP Requests**: Max 3 requests per 10 minutes per mobile number/IP.

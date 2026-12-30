@@ -1,4 +1,4 @@
-# MahaKamgar — Database Schema & Data Dictionary
+# KamgarHub — Database Schema & Data Dictionary
 
 All tables are implemented in **MySQL 8.0+** using the **InnoDB** storage engine with `utf8mb4` character set and `utf8mb4_unicode_ci` collation to support Devanagari script (मराठी/हिंदी).
 

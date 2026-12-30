@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../../context/LanguageContext';
-import { HardHat, Phone, Mail, MapPin, ShieldCheck, Heart } from 'lucide-react';
+import { HardHat, Mail, MapPin, ShieldCheck, Heart } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   const { t } = useLanguage();
@@ -83,25 +83,24 @@ export const Footer: React.FC = () => {
             </ul>
           </div>
 
-          {/* Support & Helpline */}
+          {/* Support & Operator Info */}
           <div>
             <h3 className="text-sm font-semibold text-white uppercase tracking-wider mb-4">
               {t('footer.support')}
             </h3>
             <ul className="space-y-3 text-sm">
               <li className="flex items-start space-x-2.5">
-                <Phone className="w-4 h-4 text-orange-500 shrink-0 mt-0.5" />
-                <span className="text-white font-medium">1800-200-5566 (Toll Free)</span>
-              </li>
-              <li className="flex items-start space-x-2.5">
                 <Mail className="w-4 h-4 text-orange-500 shrink-0 mt-0.5" />
-                <span>support@mahakamgar.in</span>
+                <span>support@jpdigitechsolutions.com</span>
               </li>
               <li className="flex items-start space-x-2.5">
                 <MapPin className="w-4 h-4 text-orange-500 shrink-0 mt-0.5" />
-                <span>मंत्रालय, मुंबई, महाराष्ट्र - ४०००३२</span>
+                <span>JP DigiTech Solutions, महाराष्ट्र, भारत</span>
               </li>
             </ul>
+            <p className="mt-4 text-[11px] text-slate-400 leading-relaxed">
+              {t('footer.disclaimer')}
+            </p>
           </div>
         </div>
 

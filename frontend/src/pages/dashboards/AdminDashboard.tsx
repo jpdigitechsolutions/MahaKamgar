@@ -293,10 +293,10 @@ export const AdminDashboard: React.FC = () => {
         <div>
           <div className="inline-flex items-center space-x-1.5 px-3 py-1 rounded-full bg-orange-500/20 text-orange-400 border border-orange-500/30 text-xs font-semibold mb-2">
             <ShieldCheck className="w-4 h-4 text-orange-400" />
-            <span>महाकामगार राज्य प्रशासन केंद्र (State Administration)</span>
+            <span>कामगारहब व्यवस्थापन कक्ष (Platform Admin)</span>
           </div>
           <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
-            प्रशासक नियंत्रण कक्ष
+            प्लॅटफॉर्म नियंत्रण कक्ष
           </h1>
           <p className="text-xs sm:text-sm text-slate-400 mt-1">
             ३६ जिल्ह्यांतील कामगार पडताळणी, ग्राहक सुरक्षा व वाद निवारण नियंत्रण

@@ -1,4 +1,4 @@
-# MahaKamgar - Environment Setup & Prerequisites
+# KamgarHub - Environment Setup & Prerequisites
 
 ## 1. Local Development Environment Requirements
 - **OS**: Windows 10/11 or Linux
@@ -79,7 +79,7 @@
    In `frontend/.env`:
    ```ini
    VITE_API_BASE_URL=http://127.0.0.1:8000/api/v1
-   VITE_APP_NAME="MahaKamgar"
+   VITE_APP_NAME="KamgarHub"
    ```
 
 4. **Start Vite Development Server**:

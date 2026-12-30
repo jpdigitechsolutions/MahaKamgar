@@ -254,7 +254,7 @@ export const LoginPage: React.FC = () => {
               className="p-2 rounded-xl bg-gray-50 hover:bg-orange-50 hover:text-orange-700 border border-gray-200 text-left transition-colors font-medium"
             >
               <span className="block font-bold">सुपर ॲडमिन (Admin)</span>
-              <span className="text-[10px] text-gray-500">महाकामगार प्रशासन</span>
+              <span className="text-[10px] text-gray-500">कामगारहब व्यवस्थापक</span>
             </button>
           </div>
         </div>

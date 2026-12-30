@@ -1,4 +1,4 @@
-# MahaKamgar (महाकामगार) - REST API Documentation v1
+# KamgarHub (कामगारहब) - REST API Documentation v1
 
 Base URL: `/api/v1`  
 Authentication: HTTP Bearer Token (Laravel Sanctum)  

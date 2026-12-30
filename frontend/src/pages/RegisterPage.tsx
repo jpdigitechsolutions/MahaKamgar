@@ -720,11 +720,11 @@ export const RegisterPage: React.FC = () => {
           {role === 'worker' && step === 4 && (
             <div className="space-y-4">
               <h2 className="text-base font-bold text-gray-900 border-b border-gray-100 pb-2">
-                ४. शासकीय ओळख पडताळणी (KYC Details)
+                ४. ओळख पडताळणी (KYC Details)
               </h2>
 
               <p className="text-xs text-gray-500 leading-relaxed">
-                महाकामगार मंचावर 'पडताळणी पूर्ण' (Verified Badge) मिळवण्यासाठी शासकीय ओळखपत्राचा प्रकार व क्रमांक नोंदवा.
+                कामगारहब मंचावर 'पडताळणी पूर्ण' (Verified Badge) मिळवण्यासाठी ओळखपत्राचा प्रकार व क्रमांक नोंदवा.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -792,7 +792,7 @@ export const RegisterPage: React.FC = () => {
                 <label className="flex items-start space-x-2 cursor-pointer font-medium">
                   <input type="checkbox" required defaultChecked className="mt-0.5 rounded text-orange-600" />
                   <span>
-                    मी प्रमाणित करतो/करते की मी दिलेली माहिती खरी असून, महाकामगार मंचाच्या अटी व शर्ती मला मान्य आहेत.
+                    मी प्रमाणित करतो/करते की मी दिलेली माहिती खरी असून, कामगारहब (KamgarHub - JP DigiTech Solutions चे खाजगी व्यासपीठ) च्या अटी व शर्ती मला मान्य आहेत.
                   </span>
                 </label>
               </div>

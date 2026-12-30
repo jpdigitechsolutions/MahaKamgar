@@ -32,11 +32,11 @@ const translations: Record<Language, Record<string, string>> = {
     'nav.register': 'नोंदणी करा',
     'nav.dashboard': 'डॅशबोर्ड',
     'nav.logout': 'लॉगआउट',
-    'brand.title': 'महाकामगार',
+    'brand.title': 'कामगारहब',
     'brand.subtitle': 'महाराष्ट्र कामगार व कुशल कारागीर मंच',
 
     // Hero & Search
-    'hero.badge': 'महाराष्ट्र शासनाची कामगार कल्याण भावना • थेट रोजगार',
+    'hero.badge': 'खाजगी व थेट रोजगार मंच • ०% कमिशन',
     'hero.title_start': 'महाराष्ट्रातील विश्वासू',
     'hero.title_highlight': 'कुशल कामगार व कारागीर',
     'hero.title_end': 'थेट कामावर ठेवा',
@@ -74,7 +74,7 @@ const translations: Record<Language, Record<string, string>> = {
     'card.busy': 'सध्या कामावर',
 
     // How it works & CTA
-    'hiw.title': 'महाकामगार कसे कार्य करते?',
+    'hiw.title': 'कामगारहब कसे कार्य करते?',
     'hiw.desc': 'कोणतेही कमिशन किंवा मध्यस्थ नाही. थेट कामगार निवडा आणि बोला.',
     'hiw.step1_title': '१. कामगार शोधा',
     'hiw.step1_desc': 'जिल्हा, तालुका आणि कामाच्या प्रकारानुसार योग्य कारागीर निवडा.',
@@ -187,12 +187,13 @@ const translations: Record<Language, Record<string, string>> = {
     'customer.give_review': 'रेटिंग द्या',
 
     // Footer
-    'footer.about': 'महाकामगार हा महाराष्ट्रातील सर्व ३६ जिल्ह्यांतील असंघटित कामगार आणि कारागिरांना डिजिटल ओळख व रोजगार मिळवून देणारा समर्पित प्लॅटफॉर्म आहे.',
+    'footer.about': 'कामगारहब (KamgarHub) हा JP DigiTech Solutions द्वारे संचालित खाजगी मंच असून महाराष्ट्रातील ३६ जिल्ह्यांतील कामगार आणि कारागिरांना थेट रोजगार संधींशी जोडतो.',
     'footer.quick_links': 'महत्त्वाच्या लिंक्स',
     'footer.support': 'मदत व संपर्क',
-    'footer.helpline': 'कामगार हेल्पलाइन (टोल फ्री): १८००-२००-५५६६',
-    'footer.email': 'ईमेल: support@mahakamgar.in',
-    'footer.rights': 'सर्व हक्क राखीव. महाराष्ट्र कामगार मंच.',
+    'footer.helpline': 'खाजगी संपर्क: support@jpdigitechsolutions.com',
+    'footer.email': 'ईमेल: support@jpdigitechsolutions.com',
+    'footer.rights': 'सर्व हक्क राखीव. KamgarHub (JP DigiTech Solutions).',
+    'footer.disclaimer': 'अस्वीकरण: हे एक स्वतंत्र खाजगी व्यासपीठ आहे आणि याचा महाराष्ट्र शासन किंवा कोणत्याही सरकारी संस्थेशी संबंध नाही.',
   },
   hi: {
     'common.loading': 'जानकारी लोड हो रही है...',
@@ -216,10 +217,10 @@ const translations: Record<Language, Record<string, string>> = {
     'nav.register': 'पंजीकरण करें',
     'nav.dashboard': 'डैशबोर्ड',
     'nav.logout': 'लॉगआउट',
-    'brand.title': 'महाकामगार',
+    'brand.title': 'कामगारहब',
     'brand.subtitle': 'महाराष्ट्र श्रमिक एवं कुशल कारीगर मंच',
 
-    'hero.badge': 'महाराष्ट्र सरकार की श्रम कल्याण भावना • प्रत्यक्ष रोजगार',
+    'hero.badge': 'निजी एवं प्रत्यक्ष रोजगार मंच • 0% कमीशन',
     'hero.title_start': 'महाराष्ट्र के विश्वसनीय',
     'hero.title_highlight': 'कुशल श्रमिक और कारीगर',
     'hero.title_end': 'सीधे काम पर रखें',
@@ -254,7 +255,7 @@ const translations: Record<Language, Record<string, string>> = {
     'card.available': 'उपलब्ध',
     'card.busy': 'कार्यरत',
 
-    'hiw.title': 'महाकामगार कैसे कार्य करता है?',
+    'hiw.title': 'कामगारहब कैसे कार्य करता है?',
     'hiw.desc': 'कोई कमीशन या दलाल नहीं। सीधा संपर्क और बातचीत।',
     'hiw.step1_title': '1. श्रमिक खोजें',
     'hiw.step1_desc': 'जिला, तहसील और कार्य अनुसार उपयुक्त कारीगर चुनें।',
@@ -360,12 +361,13 @@ const translations: Record<Language, Record<string, string>> = {
     'customer.no_bookings': 'आपने अभी तक किसी श्रमिक को काम पर नहीं रखा है।',
     'customer.give_review': 'रेटिंग दें',
 
-    'footer.about': 'महाकामगार महाराष्ट्र के 36 जिलों में असंगठित क्षेत्र के श्रमिकों और कारीगरों को सशक्त बनाने वाला मंच है।',
+    'footer.about': 'कामगारहब (KamgarHub) JP DigiTech Solutions द्वारा संचालित एक निजी मंच है जो महाराष्ट्र के 36 जिलों के श्रमिकों और कारीगरों को सीधे रोजगार से जोड़ता है।',
     'footer.quick_links': 'त्वरित लिंक',
     'footer.support': 'सहायता और संपर्क',
-    'footer.helpline': 'हेल्पलाइन (टोल फ्री): 1800-200-5566',
-    'footer.email': 'ईमेल: support@mahakamgar.in',
-    'footer.rights': 'सर्वाधिकार सुरक्षित। महाराष्ट्र कामगार मंच।',
+    'footer.helpline': 'संपर्क ईमेल: support@jpdigitechsolutions.com',
+    'footer.email': 'ईमेल: support@jpdigitechsolutions.com',
+    'footer.rights': 'सर्वाधिकार सुरक्षित। KamgarHub (JP DigiTech Solutions).',
+    'footer.disclaimer': 'अस्वीकरण: यह एक स्वतंत्र निजी मंच है और महाराष्ट्र सरकार या किसी सरकारी संस्था से संबद्ध नहीं है।',
   },
   en: {
     'common.loading': 'Loading...',
@@ -389,7 +391,7 @@ const translations: Record<Language, Record<string, string>> = {
     'nav.register': 'Register',
     'nav.dashboard': 'Dashboard',
     'nav.logout': 'Logout',
-    'brand.title': 'MahaKamgar',
+    'brand.title': 'KamgarHub',
     'brand.subtitle': 'Maharashtra Labour & Skilled Artisans Platform',
 
     'hero.badge': 'Direct Hiring • Zero Middlemen Commission',
@@ -427,7 +429,7 @@ const translations: Record<Language, Record<string, string>> = {
     'card.available': 'Available Now',
     'card.busy': 'Currently Working',
 
-    'hiw.title': 'How MahaKamgar Works',
+    'hiw.title': 'How KamgarHub Works',
     'hiw.desc': 'No commissions, no hidden charges. Transparent direct hiring.',
     'hiw.step1_title': '1. Search & Filter',
     'hiw.step1_desc': 'Filter by Maharashtra district, taluka, trade category, and budget.',
@@ -533,12 +535,13 @@ const translations: Record<Language, Record<string, string>> = {
     'customer.no_bookings': 'You have not hired any workers yet.',
     'customer.give_review': 'Leave Review',
 
-    'footer.about': 'MahaKamgar is dedicated to digitizing and uplifting informal workers across all 36 districts of Maharashtra.',
+    'footer.about': 'KamgarHub is a private marketplace operated by JP DigiTech Solutions connecting skilled workers across all 36 districts of Maharashtra with direct hiring opportunities.',
     'footer.quick_links': 'Quick Links',
     'footer.support': 'Help & Support',
-    'footer.helpline': 'Helpline (Toll-Free): 1800-200-5566',
-    'footer.email': 'Email: support@mahakamgar.in',
-    'footer.rights': 'All Rights Reserved. MahaKamgar Platform.',
+    'footer.helpline': 'Support: support@jpdigitechsolutions.com',
+    'footer.email': 'Email: support@jpdigitechsolutions.com',
+    'footer.rights': 'All Rights Reserved. KamgarHub (JP DigiTech Solutions).',
+    'footer.disclaimer': 'Disclaimer: Independent private platform operated by JP DigiTech Solutions. Not affiliated with the Government of Maharashtra or any government body.',
   },
 };
 

@@ -1,8 +1,8 @@
-# MahaKamgar — System Architecture Blueprint
+# KamgarHub — System Architecture Blueprint
 
 ## 1. Executive Summary & Design Constraints
 
-**MahaKamgar** is engineered to meet two foundational objectives:
+**KamgarHub** (operated by JP DigiTech Solutions) is engineered to meet two foundational objectives:
 1. Deliver a scalable, modern, high-performance web and mobile marketplace for unorganized & skilled labour across Maharashtra.
 2. Deploy reliably on **Hostinger Premium Shared Web Hosting** without requiring persistent Node.js background daemons, PM2, persistent Redis server processes, Docker, or root-level server access, while remaining 100% portable to a future Linux VPS or Kubernetes cluster.
 

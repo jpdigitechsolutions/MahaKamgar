@@ -81,6 +81,6 @@ class Booking extends Model
 
     public static function generateBookingNumber(): string
     {
-        return 'MK-' . date('Ymd') . '-' . strtoupper(substr(uniqid(), -5));
+        return 'KH-' . date('Ymd') . '-' . strtoupper(substr(uniqid(), -5));
     }
 }

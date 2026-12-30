@@ -1,4 +1,4 @@
-# MahaKamgar - QA & Testing Verification Report
+# KamgarHub - QA & Testing Verification Report
 
 **Execution Date**: 2026-12-30  
 **Environment**: Local (PHP 8.2.12 + MariaDB/MySQL + Node 22 + React 18 + Vite 6)  

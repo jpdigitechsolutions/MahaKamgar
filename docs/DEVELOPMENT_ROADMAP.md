@@ -1,4 +1,4 @@
-# MahaKamgar - Development Roadmap & Sprint Plan
+# KamgarHub - Development Roadmap & Sprint Plan
 
 ## Sprint 1: Architecture, Planning & Database Design (Completed)
 - [x] Full System Architecture Specification (`PROJECT_ARCHITECTURE.md`).

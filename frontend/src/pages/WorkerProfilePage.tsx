@@ -365,7 +365,7 @@ export const WorkerProfilePage: React.FC = () => {
                 </div>
                 <div className="p-3 rounded-xl bg-emerald-50 border border-emerald-100 flex items-center space-x-2.5 text-emerald-800">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                  <span>शासकीय ओळखपत्र प्रशासनाकडून तपासले</span>
+                  <span>ओळखपत्र (KYC) टीमकडून तपासले</span>
                 </div>
                 <div className="p-3 rounded-xl bg-emerald-50 border border-emerald-100 flex items-center space-x-2.5 text-emerald-800">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -398,7 +398,7 @@ export const WorkerProfilePage: React.FC = () => {
               २. काम समाधानकारक पूर्ण झाल्यानंतरच ठरलेली मजुरी द्या.
             </p>
             <p>
-              ३. काही अडचण किंवा वाद निर्माण झाल्यास त्वरित महाकामगार हेल्पलाइन १८००-२००-५५६६ वर संपर्क साधा.
+              ३. काही अडचण किंवा वाद निर्माण झाल्यास आपल्या डॅशबोर्डवरून तक्रार नोंदवा किंवा support@jpdigitechsolutions.com वर संपर्क साधा.
             </p>
           </div>
         </div>

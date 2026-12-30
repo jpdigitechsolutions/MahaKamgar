@@ -72,9 +72,9 @@ class TestUsersAndMarketplaceSeeder extends Seeder
 
         // 1. Super Admin
         $superAdminId = DB::table('users')->insertGetId([
-            'name' => 'MahaKamgar SuperAdmin',
+            'name' => 'KamgarHub SuperAdmin',
             'mobile' => '9999900000',
-            'email' => 'superadmin@mahakamgar.in',
+            'email' => 'superadmin@kamgarhub.in',
             'password' => $password,
             'role' => 'superadmin',
             'preferred_language' => 'mr',
@@ -87,9 +87,9 @@ class TestUsersAndMarketplaceSeeder extends Seeder
 
         // 2. Admin
         $adminId = DB::table('users')->insertGetId([
-            'name' => 'MahaKamgar Admin',
+            'name' => 'KamgarHub Admin',
             'mobile' => '9999911111',
-            'email' => 'admin@mahakamgar.in',
+            'email' => 'admin@kamgarhub.in',
             'password' => $password,
             'role' => 'admin',
             'preferred_language' => 'mr',
@@ -472,9 +472,9 @@ class TestUsersAndMarketplaceSeeder extends Seeder
 
         // 9. Platform Settings
         $settings = [
-            ['key' => 'platform_name', 'value' => 'MahaKamgar (महाकामगार)', 'type' => 'string', 'description' => 'Platform display name'],
-            ['key' => 'support_mobile', 'value' => '1800-200-5566', 'type' => 'string', 'description' => 'Toll-free worker helpline'],
-            ['key' => 'support_email', 'value' => 'support@mahakamgar.in', 'type' => 'string', 'description' => 'Helpdesk email address'],
+            ['key' => 'platform_name', 'value' => 'KamgarHub (कामगारहब)', 'type' => 'string', 'description' => 'Platform display name'],
+            ['key' => 'operator_name', 'value' => 'JP DigiTech Solutions', 'type' => 'string', 'description' => 'Operating private entity'],
+            ['key' => 'support_email', 'value' => 'support@jpdigitechsolutions.com', 'type' => 'string', 'description' => 'Helpdesk email address'],
             ['key' => 'min_daily_wage', 'value' => '400', 'type' => 'integer', 'description' => 'Minimum allowable daily wage in INR'],
             ['key' => 'enable_sms_otp', 'value' => 'true', 'type' => 'boolean', 'description' => 'Toggle SMS gateway vs mock OTP in dev'],
         ];

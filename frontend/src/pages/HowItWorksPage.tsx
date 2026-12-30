@@ -27,7 +27,7 @@ export const HowItWorksPage: React.FC = () => {
           <span>पारदर्शक व सुरक्षित रोजगार मंच</span>
         </div>
         <h1 className="text-3xl sm:text-5xl font-extrabold text-gray-900 tracking-tight">
-          महाकामगार कसे कार्य करते?
+          कामगारहब (KamgarHub) कसे कार्य करते?
         </h1>
         <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
           महाराष्ट्रातील बांधकाम, विद्युत, प्लंबिंग, सुतार व शेती क्षेत्रातील कामगारांना दलालांशिवाय थेट कामाच्या संधी मिळवून देणारी आधुनिक प्रणाली.
@@ -73,11 +73,11 @@ export const HowItWorksPage: React.FC = () => {
         </div>
       </div>
 
-      {/* Why Choose MahaKamgar */}
+      {/* Why Choose KamgarHub */}
       <div className="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 shadow-xl space-y-8">
         <div className="text-center max-w-2xl mx-auto space-y-2">
           <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
-            महाकामगारची मुख्य वैशिष्ट्ये
+            कामगारहबची मुख्य वैशिष्ट्ये
           </h2>
           <p className="text-xs sm:text-sm text-slate-400">
             पारंपरिक अड्ड्यांवरील दलाली संपवून कामगारांना सन्मान आणि ग्राहकांना विश्वास
@@ -87,9 +87,9 @@ export const HowItWorksPage: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 text-xs">
           <div className="p-5 rounded-2xl bg-slate-800/60 border border-slate-700/60 space-y-2">
             <ShieldCheck className="w-6 h-6 text-emerald-400" />
-            <h3 className="font-bold text-sm text-white">१००% शासकीय ओळख पडताळणी</h3>
+            <h3 className="font-bold text-sm text-white">१००% ओळख पडताळणी (KYC)</h3>
             <p className="text-slate-400 leading-relaxed">
-              प्रत्येक कामगाराचे आधार कार्ड व शासकीय ओळखपत्र तपासून 'Verified Badge' दिला जातो.
+              प्रत्येक कामगाराचे ओळखपत्र तपासून प्लॅटफॉर्मवर 'Verified Badge' दिला जातो.
             </p>
           </div>
 
@@ -114,7 +114,7 @@ export const HowItWorksPage: React.FC = () => {
       {/* CTA Bottom */}
       <div className="text-center pt-6 space-y-4">
         <h2 className="text-2xl font-bold text-gray-900">
-          आजच महाकामगार मंचावर सहभागी व्हा
+          आजच कामगारहब मंचावर सहभागी व्हा
         </h2>
         <div className="flex justify-center gap-4">
           <Link

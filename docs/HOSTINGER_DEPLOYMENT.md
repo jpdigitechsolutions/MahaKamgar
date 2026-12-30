@@ -1,4 +1,4 @@
-# Hostinger Shared Hosting Deployment Guide - MahaKamgar
+# Hostinger Shared Hosting Deployment Guide - KamgarHub
 
 ## Server & Infrastructure Overview
 - **Hostinger Account User**: `u245049674`

@@ -1,4 +1,4 @@
-# MahaKamgar (महाकामगार) - Entity Relationship (ER) Diagram
+# KamgarHub (कामगारहब) - Entity Relationship (ER) Diagram
 
 ```mermaid
 erDiagram
